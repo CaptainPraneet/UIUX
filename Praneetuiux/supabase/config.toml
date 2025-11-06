@@ -1,0 +1,10 @@
+project_id = "tujgokjnwgjfjaxzwdgv"
+
+[functions.send-daily-reminder]
+verify_jwt = false
+
+[functions.setup-daily-cron]
+verify_jwt = false
+
+[functions.faq-chat]
+verify_jwt = false
